@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#e6f1f5"/>
+<circle cx="400" cy="360" r="150" fill="#1d5d82" opacity=".92"/>
+<path d="M175 870c25-205 125-285 225-285s200 80 225 285" fill="#123b54"/>
+<text x="400" y="395" text-anchor="middle" font-family="Arial,sans-serif" font-size="135" font-weight="700" fill="white">BV</text>
+<text x="400" y="950" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#64748b">ADD PROFILE PHOTO</text>
+</svg>
